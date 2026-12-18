@@ -1,0 +1,3 @@
+# Adversarial GraphQL operation witnesses — Baysöz Labs <baysozlabs@proton.me>
+query Wide { a: user(id: "1") { id } b: user(id: "2") { id } c: user(id: "3") { id } }
+query Introspect { __schema { queryType { name } } }

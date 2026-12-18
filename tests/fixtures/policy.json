@@ -1,0 +1,7 @@
+{
+  "vendor": "Baysöz Labs <baysozlabs@proton.me>",
+  "max_depth": 8,
+  "max_complexity": 100,
+  "max_aliases": 2,
+  "max_variables": 20
+}
